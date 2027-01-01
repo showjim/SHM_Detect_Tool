@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shm-detect-tool"
+version = "1.0.0"
+description = "Lightweight ATE Shmoo log diagnosis tool with pure-NumPy CNN inference"
+readme = "README.md"
+license = { text = "GPL-3.0-only" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Jerry Zhou", email = "zhouchao486@gmail.com" },
+]
+keywords = ["ATE", "shmoo", "semiconductor", "CNN", "Teradyne", "IG-XL"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Manufacturing",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy>=1.24.0",
+    "XlsxWriter>=3.1.9",
+]
+
+[project.optional-dependencies]
+train = ["torch>=2.0.0", "pandas>=1.3.0"]
+viz = ["matplotlib>=3.8.4"]
+gui = ["matplotlib>=3.8.4"]
+webapp = ["streamlit>=1.38.0"]
+dev = ["pytest", "build", "twine", "torch>=2.0.0", "pandas>=1.3.0"]
+
+[project.urls]
+Homepage = "https://github.com/showjim/SHM_Detect_Tool"
+Repository = "https://github.com/showjim/SHM_Detect_Tool"
+
+[project.scripts]
+shm-detect = "shm_detect_tool.cli:main"
+
+[project.gui-scripts]
+shm-detect-gui = "shm_detect_tool.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shm_detect_tool*"]
+
+[tool.setuptools.package-data]
+# Include the default config and bundled model weights
+shm_detect_tool = [
+    "*.json",
+    "*.pth",
+    "*.npz",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+include LICENSE
+include README.md
+recursive-include shm_detect_tool *.py *.json *.pth *.npz
+global-exclude __pycache__ *.py[cod]

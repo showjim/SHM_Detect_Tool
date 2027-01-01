@@ -1,0 +1,24 @@
+.idea/
+.vscode/
+.claude/
+.superpowers/
+workDir/
+Output/
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Generated reports & temp files
+*.xlsx
+*_tmp_file.csv
+
+# macOS & local env
+.DS_Store
+.pytest_cache/
+.venv/

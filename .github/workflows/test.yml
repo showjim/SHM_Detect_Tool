@@ -1,0 +1,63 @@
+name: Tests
+
+on:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+jobs:
+  test-core:
+    name: Core (zero-torch) Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install core package and pytest
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e . pytest
+
+      - name: Run zero-torch core tests and CLI smoke check
+        run: |
+          python -m pytest \
+            tests/test_ate_rules.py \
+            tests/test_correlation.py \
+            tests/test_log_parser.py \
+            tests/test_parser_and_units.py
+          shm-detect --version
+          cp sample/sample_s2s.txt /tmp/ci_sample_s2s.txt
+          shm-detect analyse --file /tmp/ci_sample_s2s.txt --config sample/SHM_keywords_setting_s2s.json
+          test -f /tmp/ci_sample_s2s.txt_report.xlsx
+
+  test-full:
+    name: Full suite Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install full dependencies (CPU-only PyTorch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -e ".[dev,viz,webapp]"
+
+      - name: Run full pytest suite
+        run: xvfb-run -a python -m pytest

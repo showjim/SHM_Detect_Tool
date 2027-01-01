@@ -1,0 +1,13 @@
+services:
+  shmootool:
+    image: ghcr.io/showjim/shm_detect_tool:latest
+    pull_policy: always
+    container_name: shmooTool
+    environment:
+      - TZ=Asia/Shanghai
+    volumes:
+      - ./workDir:/app/workDir
+      - ./Output:/app/Output
+    restart: always
+    ports:
+      - 8503:8501

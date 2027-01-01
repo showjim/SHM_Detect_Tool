@@ -1,0 +1,152 @@
+Datalog report
+01/01/2026 09:00:00
+      Prog Name:    Demo_Device_FT_Program.igxl
+       Job Name:    Demo_Device_FT_SHM
+            Lot:    DEMO_LOT_001
+       Operator:    engineer
+      Test Mode:    Engineering
+      Node Name:    ATE-DEMO-01
+    Channel map:    Demo_Channel_Map
+
+    Site Number:
+         0,  1
+
+    Device#: 1
+
+
+01/01/2026 09:00:05 AM
+Demo_Pass_Clean_SHM:
+Site: 0
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_pass_01.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	P	P	P	P	P	P	P	P	P	P	P
+	1.40	P	P	P	P	P	P	P	P	P	P	P
+	1.30	P	P	P	P	P	P	P	P	P	P	P
+	1.20	P	P	P	P	P	P	P	P	P	P	P
+	1.10	.	P	P	P	P	P	P	P	P	P	P
+	1.00	.	P	P	P	P	*	P	P	P	P	P
+	0.90	.	.	P	P	P	P	P	P	P	P	P
+	0.80	.	.	.	P	P	P	P	P	P	P	P
+	0.70	.	.	.	.	P	P	P	P	P	P	P
+	0.60	.	.	.	.	.	.	P	P	P	P	P
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
+
+
+01/01/2026 09:00:10 AM
+Demo_Pass_Marginal_SHM:
+Site: 0
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_marginal_02.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	.	.	P	P	P	P	P	P	P	P	P
+	1.40	.	.	P	P	P	P	P	P	P	P	P
+	1.30	.	.	.	P	P	P	P	P	P	P	P
+	1.20	.	.	.	P	P	P	P	P	P	P	P
+	1.10	.	.	.	.	P	P	P	P	P	P	P
+	1.00	.	.	.	.	P	*	P	P	P	P	P
+	0.90	.	.	.	.	.	.	P	P	P	P	P
+	0.80	.	.	.	.	.	.	.	P	P	P	P
+	0.70	.	.	.	.	.	.	.	.	.	.	.
+	0.60	.	.	.	.	.	.	.	.	.	.	.
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
+
+
+01/01/2026 09:00:15 AM
+Demo_Fail_Hole_SHM:
+Site: 0
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_hole_03.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	P	P	P	P	P	P	P	P	P	P	P
+	1.40	P	P	P	P	P	P	.	P	P	P	P
+	1.30	P	P	P	P	P	P	P	P	P	P	P
+	1.20	P	P	P	P	P	P	P	P	.	P	P
+	1.10	.	P	P	P	P	P	P	P	P	P	P
+	1.00	.	P	P	P	P	*	P	P	P	P	P
+	0.90	.	.	P	P	P	P	P	P	P	P	P
+	0.80	.	.	.	P	P	P	P	P	P	P	P
+	0.70	.	.	.	.	P	P	P	P	P	P	P
+	0.60	.	.	.	.	.	.	.	P	P	P	P
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
+
+
+01/01/2026 09:00:20 AM
+Demo_Fail_Vol_SHM:
+Site: 0
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_vol_04.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	.	.	.	.	.	.	P	P	P	P	P
+	1.40	.	.	.	.	.	.	P	P	P	P	P
+	1.30	.	.	.	.	.	.	P	P	P	P	P
+	1.20	.	.	.	.	.	.	.	P	P	P	P
+	1.10	.	.	.	.	.	.	.	P	P	P	P
+	1.00	.	.	.	.	.	#	.	P	P	P	P
+	0.90	.	.	.	.	.	.	.	.	P	P	P
+	0.80	.	.	.	.	.	.	.	.	.	P	P
+	0.70	.	.	.	.	.	.	.	.	.	.	.
+	0.60	.	.	.	.	.	.	.	.	.	.	.
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
+
+
+01/01/2026 09:00:25 AM
+Demo_Fail_Freq_SHM:
+Site: 1
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_freq_05.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	P	P	P	P	P	P	P	P	P	P	P
+	1.40	P	P	P	P	P	P	P	P	P	P	P
+	1.30	.	P	P	P	P	P	P	P	P	P	P
+	1.20	.	.	P	P	P	P	P	P	P	P	P
+	1.10	.	.	.	.	.	.	.	.	P	P	P
+	1.00	.	.	.	.	.	#	.	.	.	.	.
+	0.90	.	.	.	.	.	.	.	.	.	.	.
+	0.80	.	.	.	.	.	.	.	.	.	.	.
+	0.70	.	.	.	.	.	.	.	.	.	.	.
+	0.60	.	.	.	.	.	.	.	.	.	.	.
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
+
+
+01/01/2026 09:00:30 AM
+Demo_Pass_Clean_SHM:
+Site: 1
+ResultMode is: ResultsSeparate
+Cur_Pat_Name:demo_func_pass_01.pat
+Pat_Cycle_Cnt:102400
+Cur_T_SPEC:Tcoef=1.00
+Cur_V_SPEC:Vcoef=1.00
+	Tcoef(%)
+	1.50	P	P	P	P	P	P	P	P	P	P	P
+	1.40	P	P	P	P	P	P	P	P	P	P	P
+	1.30	P	P	P	P	P	P	P	P	P	P	P
+	1.20	.	P	P	P	P	P	P	P	P	P	P
+	1.10	.	P	P	P	P	P	P	P	P	P	P
+	1.00	.	.	P	P	P	*	P	P	P	P	P
+	0.90	.	.	P	P	P	P	P	P	P	P	P
+	0.80	.	.	.	P	P	P	P	P	P	P	P
+	0.70	.	.	.	.	P	P	P	P	P	P	P
+	0.60	.	.	.	.	.	.	P	P	P	P	P
+	0.50	.	.	.	.	.	.	.	.	.	.	.
+		0.80	0.84	0.88	0.92	0.96	1.00	1.04	1.08	1.12	1.16	1.20	:Vcoef(%)
