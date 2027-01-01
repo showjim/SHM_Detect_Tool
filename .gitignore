@@ -18,6 +18,10 @@ dist/
 *.xlsx
 *_tmp_file.csv
 
+# Local training outputs (default output path at repo root)
+/state_dict_v2.pth
+/state_dict_v2.npz
+
 # macOS & local env
 .DS_Store
 .pytest_cache/
